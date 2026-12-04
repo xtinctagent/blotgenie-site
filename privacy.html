@@ -1,31 +1,36 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy · Blot Genie</title><meta name="description" content="Blot Genie works on your Mac. We don't collect your documents or any personal data."><link rel="icon" href="icon.png"><link rel="stylesheet" href="page.css"></head><body><div class="nav"><div class="wrap"><a class="brand" href="/"><img src="icon.png" alt="">Blot Genie</a><a href="/support.html">Support</a><a href="/privacy.html" aria-current="page">Privacy</a></div></div>
-<header class="hero"><div class="wrap"><h1>Privacy Policy</h1><p class="lede">Blot Genie works on your Mac. Your documents never come to us.</p><p class="updated">Last updated November 24, 2026</p></div></header>
+<title>Privacy Policy · Blot Genie</title><meta name="description" content="Blot Genie processes documents on your Mac with no developer servers, no account, no analytics, and no tracking."><link rel="icon" href="icon.png"><link rel="stylesheet" href="page.css"></head><body><div class="nav"><div class="wrap"><a class="brand" href="/"><img src="icon.png" alt="">Blot Genie</a><a href="/support.html">Support</a><a href="/privacy.html" aria-current="page">Privacy</a></div></div>
+<header class="hero"><div class="wrap"><h1>Privacy Policy</h1><p class="lede">Blot Genie works on your Mac. Your documents never come to us.</p><p class="updated">Last updated December 4, 2026</p></div></header>
 <main class="wrap">
-<div class="card"><strong>The short version</strong>We don't collect your documents, your redactions or any personal data. There's no account, no analytics, no advertising and no tracking. The Mac App Store version of Blot Genie has no permission to connect to the internet.</div>
+<div class="card"><strong>The short version</strong>Blot Genie operates with no developer servers and does not collect your documents, names, redactions, or usage data. There is no account, no analytics, no advertising, and no tracking across apps or websites. The Mac App Store version has no internet-client entitlement.</div>
 <section><h2>Your documents</h2>
-<p>Blot Genie reads the documents and images you open so it can find and hide private details. All of that happens on your Mac:</p>
-<ul><li>Detection uses an AI model that is built into the app and runs on your Mac.</li>
+<p>Blot Genie processes the documents and images you open on your Mac so it can find and hide private details. Detection, text recognition, and redaction run locally:</p>
+<ul><li>Detection combines local structured identifier checks with an AI model built into the app that runs on your Mac.</li>
 <li>Text in images and scanned pages is read with Apple's on-device text recognition.</li>
 <li>Deep Scan, where available, uses Apple's on-device language model.</li></ul>
-<p>We never receive your documents, the names or numbers found in them, or your redaction choices. Nothing is sent to us or to an AI service.</p></section>
+<p>Blot Genie operates with no developer servers and never sends document contents, names, redactions, or usage data to the developer or to any AI service.</p></section>
 <section><h2>What stays on your Mac</h2>
-<ul><li><b>Review decisions</b> stay in the open window. Closing the window discards them.</li>
-<li><b>Saved copies</b> go where you choose. If you save to a folder that another service syncs, such as iCloud Drive or Dropbox, that service handles the file under its own terms.</li>
+<ul><li><b>Review decisions</b> stay in the open window. Closing a review window discards its review decisions.</li>
+<li><b>Saved copies</b> go where you choose. You can remove saved copies using Finder. If you save to a folder synced by another service, such as iCloud Drive or Dropbox, that service may sync the file according to its settings and terms.</li>
 <li><b>Copy for AI</b> puts the reviewed text on your clipboard. Where you paste it is up to you, and that service's own privacy policy applies to what you paste.</li>
-<li><b>Settings</b>, such as whether you've seen the welcome screens, are stored locally. So is the count of free saves and Copy for AI uses for the current month.</li>
-<li><b>Temporary files</b> are created during some conversions and stay inside the app's private storage on your Mac.</li></ul></section>
-<section><h2>Purchases</h2>
-<p>Blot Genie Plus and Pro are bought through the Mac App Store. Apple handles payment and your Apple Account. We don't receive your name, email address or payment details, and Apple gives us only sales reports that don't identify you. Apple's own privacy policy applies to your purchase.</p></section>
+<li><b>Preferences and temporary files</b>: the app stores a local preference for the welcome screens and uses temporary files inside its private storage for some conversions.</li></ul></section>
+<section><h2>Local Keychain storage</h2>
+<p>Blot Genie uses your Mac's Keychain only for local storage, never sent to the developer:</p>
+<ul><li><b>Monthly usage counters (Free and Plus plans):</b> Blot Genie counts how many reviewed copies you save and how many times you use Copy for AI each calendar month so it can apply your plan's monthly allowance. These counters stay in this Mac's Keychain only, are not synced, and earlier months are pruned automatically. Unlimited Pro usage does not write monthly counter items.</li>
+<li><b>Optional encrypted replacement keys (<code>.blotkey</code>):</b> If you save an encrypted AI replacement key for local re-hydration, Blot Genie stores its wrapping key in your login Keychain. Keychain backups or Mac migration may transfer access to restore those <code>.blotkey</code> files.</li>
+<li><b>Optional certificate signing keys (Pro):</b> If you create or save a signed redaction certificate, Blot Genie creates a local signing key. When available, the private key is kept in this Mac's Secure Enclave and cannot be exported; otherwise it is stored in your login Keychain, which Keychain backups or Mac migration may carry to another Mac.</li></ul></section>
+<section><h2>Purchases and subscriptions</h2>
+<p>Apple's App Store handles purchases, renewals, subscription restoration, and offer codes through your Apple Account. Blot Genie verifies your subscription status locally on your Mac using Apple's StoreKit framework, without a developer server or account. Blot Genie never sends document content when you buy, switch, restore, or redeem a subscription.</p>
+<p>We do not receive your name, email address, or payment details, and Apple gives us only sales reports that do not identify you. Apple's own privacy policy and <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard Terms of Use (EULA)</a> apply to your purchase.</p></section>
 <section><h2>Crash reports</h2>
-<p>Blot Genie doesn't send crash reports itself. If you've chosen to share analytics with app developers in your Mac's settings, Apple may pass us anonymous crash reports. We use them only to fix bugs. You can turn this off in System Settings → Privacy &amp; Security → Analytics &amp; Improvements.</p></section>
+<p>Blot Genie does not send crash reports itself. If you have chosen to share analytics with app developers in your Mac's settings, Apple may pass us anonymous crash reports. We use them only to fix bugs. You can turn this off in System Settings → Privacy &amp; Security → Analytics &amp; Improvements.</p></section>
 <section><h2>If you email us</h2>
-<p>If you contact <a href="mailto:support@blotgenie.com">support@blotgenie.com</a>, we use your email address and message only to reply. Please don't send us your private documents. We'll never ask for them.</p></section>
+<p>If you contact <a href="mailto:support@blotgenie.com">support@blotgenie.com</a>, we use your email address and message only to reply. Please do not send us your private documents. We will never ask for them.</p></section>
 <section><h2>This website</h2>
-<p>blotgenie.com uses no cookies, analytics or trackers. It is hosted on GitHub Pages. GitHub may log visitors' IP addresses for security; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p></section>
+<p>blotgenie.com uses no cookies, analytics, or trackers. It is hosted on GitHub Pages. GitHub may log visitors' IP addresses for security; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p></section>
 <section><h2>Children</h2>
-<p>Blot Genie doesn't collect personal information from anyone, including children.</p></section>
+<p>Blot Genie does not collect personal information from anyone, including children.</p></section>
 <section><h2>Changes and contact</h2>
-<p>If this policy changes, we'll update this page and the date at the top. Questions go to <a href="mailto:support@blotgenie.com">support@blotgenie.com</a>.</p></section>
-</main><footer><div class="wrap"><span>© 2026 Blot Genie</span><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><span>Mac and App Store are trademarks of Apple Inc. Blot Genie is not affiliated with Apple.</span></div></footer></body></html>
+<p>If this policy changes, we will update this page and the date at the top. You can also read the bundled policy offline inside the app via <b>Blot Genie → Privacy Policy…</b>. Questions go to <a href="mailto:support@blotgenie.com">support@blotgenie.com</a>.</p></section>
+</main><footer><div class="wrap"><span>© 2026 Blot Genie</span><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a><span>Mac and App Store are trademarks of Apple Inc. Blot Genie is not affiliated with Apple.</span></div></footer></body></html>
